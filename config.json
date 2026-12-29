@@ -1,0 +1,7 @@
+{
+  "analysis": {
+    "depth": "full",
+    "include_system_info": true,
+    "credential_check": "enabled"
+  }
+}
